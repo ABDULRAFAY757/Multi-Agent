@@ -1,0 +1,39 @@
+# =========================
+# Python / Backend
+# =========================
+backend/__pycache__/
+backend/app/__pycache__/
+backend/tests/__pycache__/
+*.py[cod]
+*.env
+*.sqlite3
+*.log
+
+# =========================
+# Node / Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/npm-debug.log
+frontend/yarn-error.log
+
+# =========================
+# Docker
+# =========================
+*.log
+docker-compose.override.yml
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.pyc
+*.pyo
+*.pyd
